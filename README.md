@@ -1,0 +1,2 @@
+# rashxz
+I WANT TO KNOW HOW TO MAKE A CODING 
